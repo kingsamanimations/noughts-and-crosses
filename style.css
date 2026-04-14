@@ -117,15 +117,15 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
-    border: rgb(64, 45, 88) solid 5px;
-    border-radius: 10px;
+    border: rgb(222, 202, 247) solid 5px;
+    border-radius: 20px;
     height: 70px;
     width: 400px;
     margin-bottom: 20px;
     font-size: 40px;
     font-weight: bold;
-    color: rgb(32, 15, 65);
-    background-color: rgb(245, 202, 241);
+    color: rgb(213, 197, 247);
+    background-color: rgb(122, 85, 119);
 }
 
 #resetBtn {
@@ -136,9 +136,9 @@ h1 {
     height: 60px;
     width: 200px;
     border: solid 5px;
-    border-radius: 10px;
+    border-radius: 50px;
     font-size: 30px;
     font-weight: bold;
     color: rgb(32, 15, 65);
-    background-color: rgb(241, 202, 245);
+    background-color: rgb(231, 202, 245);
 }

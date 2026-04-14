@@ -41,15 +41,15 @@ const playGame = (() => {
 
     function checkWinner() {
         // Ifthe board haas 3 rows of any variation, check the winner
-        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winningPlayer.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
-        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winningPlayer.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
-        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winningPlayer.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
-        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winningPlayer.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
-        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winningPlayer.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
-        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winningPlayer.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
-        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winningPlayer.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
-        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winningPlayer.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
-        if (board[0] !== '' && board[1] !== '' &&  board[2] !== '' && board[3] !== '' && board[4] !== '' && board[5] !== '' && board[6] !== '' && board[7] !== '' && board[8] !== '') {winningPlayer.textContent = "DRAW!"};
+        if (board[0] === board[1] && board[1] === board[2] && board[0] !== '') {removeClick(); winner.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
+        if (board[3] === board[4] && board[4] === board[5] && board[3] !== '') {removeClick(); winner.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
+        if (board[6] === board[7] && board[7] === board[8] && board[6] !== '') {removeClick(); winner.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
+        if (board[0] === board[3] && board[3] === board[6] && board[0] !== '') {removeClick(); winner.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
+        if (board[1] === board[4] && board[4] === board[7] && board[1] !== '') {removeClick(); winner.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
+        if (board[2] === board[5] && board[5] === board[8] && board[2] !== '') {removeClick(); winner.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
+        if (board[0] === board[4] && board[4] === board[8] && board[0] !== '') {removeClick(); winner.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
+        if (board[2] === board[4] && board[4] === board[6] && board[2] !== '') {removeClick(); winner.textContent= `${winningPlayer} Wins!`; symbol = ''; return;}
+        if (board[0] !== '' && board[1] !== '' &&  board[2] !== '' && board[3] !== '' && board[4] !== '' && board[5] !== '' && board[6] !== '' && board[7] !== '' && board[8] !== '') {winner.textContent = "DRAW!"};
     }
     const spots = Array.from(document.getElementsByClassName('box'));
 
@@ -62,11 +62,11 @@ const playGame = (() => {
     }
     addClick();
 
-    return{addClick}
+    return {addClick}
 })();
 
 // Renders move & Reset button functionality
-const renederAndRest = (() => {
+const renderAndRest = (() => {
     const {board} = gameBoard;
     const {addClick} = playGame;
 
